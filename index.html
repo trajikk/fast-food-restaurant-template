@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wings N Extras | Crispy Wings, Bold Sauces & Loaded Sides in Baton Rouge</title>
+  <meta name="description" content="Order fresh, hot, crispy wings, boneless tenders, and loaded extras in Baton Rouge, LA. Pickup and delivery available at 1295 N Sherwood Forest Dr." />
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts (Outfit & Plus Jakarta Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            heading: ['Outfit', 'sans-serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              orange: '#FF5400',
+              red: '#D62222',
+              dark: '#0F1115',
+              card: '#181A20',
+              gold: '#FFB800',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #0c0d10;
+      color: #f3f4f6;
+    }
+    .hero-glow {
+      background: radial-gradient(circle at center, rgba(255, 84, 0, 0.25) 0%, rgba(12, 13, 16, 0) 70%);
+    }
+  </style>
+</head>
+
+<body class="font-sans antialiased selection:bg-brand-orange selection:text-white">
+
+  <!-- ================= TOP ANNOUNCEMENT BAR ================= -->
+  <aside aria-label="Announcement" class="bg-gradient-to-r from-brand-red via-brand-orange to-brand-red text-white py-2 px-4 text-center text-xs md:text-sm font-semibold tracking-wide flex items-center justify-center gap-2">
+    <i data-lucide="flame" class="w-4 h-4"></i>
+    <span>Crispy, Fresh, Never Frozen Wings in Baton Rouge! Order Direct & Save.</span>
+    <a href="#menu" class="underline ml-1 font-bold hover:text-black transition">See Menu</a>
+  </aside>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="sticky top-0 z-50 bg-[#0F1115]/90 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        
+        <!-- Logo -->
+        <a href="#" class="flex items-center gap-2">
+          <div class="w-10 h-10 rounded-xl bg-brand-orange flex items-center justify-center shadow-lg shadow-brand-orange/30">
+            <i data-lucide="flame" class="w-6 h-6 text-white"></i>
+          </div>
+          <div>
+            <span class="font-heading font-black text-2xl tracking-tight text-white block leading-none">WINGS <span class="text-brand-orange">N</span> EXTRAS</span>
+            <span class="text-[10px] tracking-widest text-zinc-400 uppercase font-semibold">Baton Rouge, LA</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-zinc-300">
+          <a href="#menu" class="hover:text-brand-orange transition">Menu</a>
+          <a href="#flavors" class="hover:text-brand-orange transition">Flavors & Heat</a>
+          <a href="#about" class="hover:text-brand-orange transition">Our Story</a>
+          <a href="#reviews" class="hover:text-brand-orange transition">Reviews</a>
+          <a href="#location" class="hover:text-brand-orange transition">Hours & Location</a>
+        </nav>
+
+        <!-- CTA Buttons -->
+        <div class="hidden md:flex items-center gap-4">
+          <a href="tel:2252184448" class="flex items-center gap-2 text-sm font-semibold text-zinc-200 hover:text-white px-3 py-2">
+            <i data-lucide="phone" class="w-4 h-4 text-brand-orange"></i>
+            (225) 218-4448
+          </a>
+          <a href="#menu" class="bg-brand-orange hover:bg-orange-600 text-white font-bold text-sm px-6 py-2.5 rounded-full shadow-lg shadow-brand-orange/30 transition transform hover:-translate-y-0.5">
+            Order Online
+          </a>
+        </div>
+
+        <!-- Mobile Hamburger Toggle -->
+        <div class="md:hidden flex items-center">
+          <button id="mobile-menu-btn" class="text-zinc-300 hover:text-white p-2" aria-label="Toggle menu">
+            <i data-lucide="menu" class="w-7 h-7"></i>
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-[#14161C] border-b border-white/10 px-4 pt-3 pb-6 space-y-3">
+      <a href="#menu" class="mobile-nav-link block py-2 text-base font-semibold text-zinc-200">Menu</a>
+      <a href="#flavors" class="mobile-nav-link block py-2 text-base font-semibold text-zinc-200">Flavors & Heat</a>
+      <a href="#about" class="mobile-nav-link block py-2 text-base font-semibold text-zinc-200">Our Story</a>
+      <a href="#reviews" class="mobile-nav-link block py-2 text-base font-semibold text-zinc-200">Reviews</a>
+      <a href="#location" class="mobile-nav-link block py-2 text-base font-semibold text-zinc-200">Hours & Location</a>
+      <div class="pt-4 flex flex-col gap-3">
+        <a href="tel:2252184448" class="w-full text-center py-3 bg-zinc-800 text-white font-bold rounded-xl flex items-center justify-center gap-2">
+          <i data-lucide="phone" class="w-4 h-4 text-brand-orange"></i> Call (225) 218-4448
+        </a>
+        <a href="#menu" class="w-full text-center py-3 bg-brand-orange text-white font-bold rounded-xl shadow-lg">
+          Order Online Now
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section class="relative pt-12 pb-20 md:pt-20 md:pb-32 overflow-hidden">
+    <div class="hero-glow absolute inset-0 pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Hero Text -->
+        <div class="lg:col-span-7 text-center lg:text-left space-y-6">
+          <div class="inline-flex items-center gap-2 bg-brand-orange/10 border border-brand-orange/30 text-brand-orange px-3.5 py-1.5 rounded-full text-xs md:text-sm font-semibold">
+            <i data-lucide="map-pin" class="w-4 h-4"></i>
+            1295 N Sherwood Forest Dr, Baton Rouge
+          </div>
+
+          <h1 class="text-4xl sm:text-6xl lg:text-7xl font-heading font-black text-white leading-[1.05] tracking-tight">
+            CRISPY WINGS.<br/>
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-orange to-brand-gold">BOLD SAUCES.</span><br/>
+            LOADED SIDES.
+          </h1>
+
+          <p class="text-zinc-400 text-base sm:text-lg max-w-xl mx-auto lg:mx-0">
+            Fresh, cooked-to-order traditional wings, boneless tenders, seasoned fries, and signature Baton Rouge house flavors. Made hot every single time.
+          </p>
+
+          <!-- CTAs -->
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+            <a href="#menu" class="w-full sm:w-auto bg-brand-orange hover:bg-orange-600 text-white font-heading font-bold text-lg px-8 py-4 rounded-xl shadow-xl shadow-brand-orange/25 transition transform hover:-translate-y-1 text-center">
+              Order Pickup & Delivery
+            </a>
+            <a href="tel:2252184448" class="w-full sm:w-auto bg-zinc-800/80 hover:bg-zinc-800 text-zinc-200 border border-white/10 font-heading font-bold text-lg px-7 py-4 rounded-xl transition text-center flex items-center justify-center gap-2">
+              <i data-lucide="phone-call" class="w-5 h-5 text-brand-orange"></i>
+              (225) 218-4448
+            </a>
+          </div>
+
+          <!-- Social Proof Badges -->
+          <div class="pt-6 border-t border-white/10 flex flex-wrap items-center justify-center lg:justify-start gap-6 text-xs text-zinc-400">
+            <div class="flex items-center gap-1.5">
+              <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-gold"></i>
+              <span>Cooked Fresh to Order</span>
+            </div>
+            <div class="flex items-center gap-1.5">
+              <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-gold"></i>
+              <span>15+ Handcrafted Sauces</span>
+            </div>
+            <div class="flex items-center gap-1.5">
+              <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-gold"></i>
+              <span>Family Owned & Local</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Image Mockup -->
+        <div class="lg:col-span-5 relative">
+          <div class="relative mx-auto max-w-md lg:max-w-none">
+            <div class="aspect-square rounded-3xl overflow-hidden border-2 border-white/10 shadow-2xl relative">
+              <img 
+                src="https://images.unsplash.com/photo-1567620832903-9fc6debc209f?q=80&w=1000&auto=format&fit=crop" 
+                alt="Wings N Extras Crispy Buffalo Wings" 
+                class="w-full h-full object-cover transform hover:scale-105 transition duration-700"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+              
+              <!-- Floating Badge -->
+              <div class="absolute bottom-6 left-6 right-6 bg-brand-card/95 backdrop-blur-md p-4 rounded-2xl border border-white/10 flex items-center justify-between">
+                <div>
+                  <div class="text-xs text-zinc-400 uppercase font-semibold">Today's Special</div>
+                  <div class="font-heading font-bold text-white text-lg">10 Pc Combo + Seasoned Fries</div>
+                </div>
+                <span class="text-brand-gold font-heading font-extrabold text-xl">$14.99</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CATEGORY SHORTCUTS / HIGHLIGHTS ================= -->
+  <section class="py-6 border-y border-white/10 bg-[#121419]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+        <div class="p-4 rounded-xl hover:bg-white/5 transition">
+          <div class="w-12 h-12 mx-auto mb-2 rounded-full bg-brand-orange/10 flex items-center justify-center text-brand-orange">
+            <i data-lucide="drumstick" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-heading font-bold text-white text-base">Jumbo Bone-In</h3>
+          <p class="text-xs text-zinc-400">Crispy & sauced to perfection</p>
+        </div>
+
+        <div class="p-4 rounded-xl hover:bg-white/5 transition">
+          <div class="w-12 h-12 mx-auto mb-2 rounded-full bg-brand-orange/10 flex items-center justify-center text-brand-orange">
+            <i data-lucide="sparkles" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-heading font-bold text-white text-base">Tenders & Boneless</h3>
+          <p class="text-xs text-zinc-400">100% All-white breast meat</p>
+        </div>
+
+        <div class="p-4 rounded-xl hover:bg-white/5 transition">
+          <div class="w-12 h-12 mx-auto mb-2 rounded-full bg-brand-orange/10 flex items-center justify-center text-brand-orange">
+            <i data-lucide="utensils" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-heading font-bold text-white text-base">Loaded Extras</h3>
+          <p class="text-xs text-zinc-400">Cheese fries, okra, celery & rolls</p>
+        </div>
+
+        <div class="p-4 rounded-xl hover:bg-white/5 transition">
+          <div class="w-12 h-12 mx-auto mb-2 rounded-full bg-brand-orange/10 flex items-center justify-center text-brand-orange">
+            <i data-lucide="clock" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-heading font-bold text-white text-base">Quick Pickup</h3>
+          <p class="text-xs text-zinc-400">Order ahead & skip the wait</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MENU SECTION ================= -->
+  <section id="menu" class="py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-brand-orange text-sm font-bold uppercase tracking-wider">Explore Our Food</span>
+        <h2 class="text-3xl sm:text-5xl font-heading font-extrabold text-white mt-2">Popular Menu Items</h2>
+        <p class="text-zinc-400 mt-3 text-sm sm:text-base">All combos served with seasoned french fries, roll, and a drink.</p>
+        
+        <!-- Category Filter Tabs (Interactive JS) -->
+        <div class="flex flex-wrap items-center justify-center gap-2 mt-8" id="menu-tabs">
+          <button class="tab-btn active bg-brand-orange text-white px-5 py-2 rounded-full text-sm font-bold transition" data-category="all">All Items</button>
+          <button class="tab-btn bg-zinc-800 hover:bg-zinc-700 text-zinc-300 px-5 py-2 rounded-full text-sm font-bold transition" data-category="wings">Traditional Wings</button>
+          <button class="tab-btn bg-zinc-800 hover:bg-zinc-700 text-zinc-300 px-5 py-2 rounded-full text-sm font-bold transition" data-category="boneless">Boneless & Tenders</button>
+          <button class="tab-btn bg-zinc-800 hover:bg-zinc-700 text-zinc-300 px-5 py-2 rounded-full text-sm font-bold transition" data-category="extras">Sides & Extras</button>
+        </div>
+      </div>
+
+      <!-- Menu Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="menu-grid">
+
+        <!-- Item 1: Traditional Combo -->
+        <div class="menu-card bg-brand-card rounded-2xl overflow-hidden border border-white/5 hover:border-brand-orange/50 transition duration-300 group" data-category="wings">
+          <div class="h-52 overflow-hidden relative">
+            <img src="https://images.unsplash.com/photo-1527477321005-4d01d719e701?q=80&w=800&auto=format&fit=crop" alt="10 Piece Traditional Wings" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+            <span class="absolute top-3 left-3 bg-brand-red text-white text-[11px] font-extrabold uppercase px-2.5 py-1 rounded-md">Best Seller</span>
+          </div>
+          <div class="p-6">
+            <div class="flex items-start justify-between gap-2">
+              <h3 class="font-heading font-bold text-xl text-white">10 Pc Traditional Wing Combo</h3>
+              <span class="text-brand-gold font-heading font-black text-xl">$15.49</span>
+            </div>
+            <p class="text-zinc-400 text-sm mt-2">10 bone-in wings tossed in up to 2 sauces. Includes seasoned fries, warm roll, and a drink.</p>
+            <div class="mt-6 flex items-center justify-between pt-4 border-t border-white/5">
+              <span class="text-xs text-zinc-400 font-medium">Includes 1 dip (Ranch/Blue Cheese)</span>
+              <a href="tel:2252184448" class="text-xs bg-brand-orange hover:bg-orange-600 text-white font-bold px-4 py-2 rounded-lg transition">Order Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 2: 6 Piece Wing Basket -->
+        <div class="menu-card bg-brand-card rounded-2xl overflow-hidden border border-white/5 hover:border-brand-orange/50 transition duration-300 group" data-category="wings">
+          <div class="h-52 overflow-hidden relative">
+            <img src="https://images.unsplash.com/photo-1567620832903-9fc6debc209f?q=80&w=800&auto=format&fit=crop" alt="6 Piece Wing Basket" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          </div>
+          <div class="p-6">
+            <div class="flex items-start justify-between gap-2">
+              <h3 class="font-heading font-bold text-xl text-white">6 Pc Wing Basket</h3>
+              <span class="text-brand-gold font-heading font-black text-xl">$9.99</span>
+            </div>
+            <p class="text-zinc-400 text-sm mt-2">6 jumbo crispy wings in your choice of flavor with seasoned french fries.</p>
+            <div class="mt-6 flex items-center justify-between pt-4 border-t border-white/5">
+              <span class="text-xs text-zinc-400 font-medium">Choice of 1 sauce</span>
+              <a href="tel:2252184448" class="text-xs bg-brand-orange hover:bg-orange-600 text-white font-bold px-4 py-2 rounded-lg transition">Order Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 3: Boneless Tenders Combo -->
+        <div class="menu-card bg-brand-card rounded-2xl overflow-hidden border border-white/5 hover:border-brand-orange/50 transition duration-300 group" data-category="boneless">
+          <div class="h-52 overflow-hidden relative">
+            <img src="https://images.unsplash.com/photo-1562967914-608f82629710?q=80&w=800&auto=format&fit=crop" alt="Crispy Hand-Breaded Tenders" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+            <span class="absolute top-3 left-3 bg-brand-orange text-white text-[11px] font-extrabold uppercase px-2.5 py-1 rounded-md">Fan Favorite</span>
+          </div>
+          <div class="p-6">
+            <div class="flex items-start justify-between gap-2">
+              <h3 class="font-heading font-bold text-xl text-white">4 Pc Hand-Breaded Tenders</h3>
+              <span class="text-brand-gold font-heading font-black text-xl">$11.99</span>
+            </div>
+            <p class="text-zinc-400 text-sm mt-2">Fresh battered all-white meat tenders served with fries, roll, and signature dipping sauce.</p>
+            <div class="mt-6 flex items-center justify-between pt-4 border-t border-white/5">
+              <span class="text-xs text-zinc-400 font-medium">Tossed or sauce on side</span>
+              <a href="tel:2252184448" class="text-xs bg-brand-orange hover:bg-orange-600 text-white font-bold px-4 py-2 rounded-lg transition">Order Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 4: Party Pack (20 Wings) -->
+        <div class="menu-card bg-brand-card rounded-2xl overflow-hidden border border-white/5 hover:border-brand-orange/50 transition duration-300 group" data-category="wings">
+          <div class="h-52 overflow-hidden relative">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=800&auto=format&fit=crop" alt="20 Piece Wing Pack" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          </div>
+          <div class="p-6">
+            <div class="flex items-start justify-between gap-2">
+              <h3 class="font-heading font-bold text-xl text-white">20 Pc Family / Game-Day Pack</h3>
+              <span class="text-brand-gold font-heading font-black text-xl">$28.99</span>
+            </div>
+            <p class="text-zinc-400 text-sm mt-2">20 crispy wings tossed in up to 3 flavors. Comes with large fries and 3 dipping sauces.</p>
+            <div class="mt-6 flex items-center justify-between pt-4 border-t border-white/5">
+              <span class="text-xs text-zinc-400 font-medium">Feeds 2 - 4 people</span>
+              <a href="tel:2252184448" class="text-xs bg-brand-orange hover:bg-orange-600 text-white font-bold px-4 py-2 rounded-lg transition">Order Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 5: Loaded Seasoned Cheese Fries -->
+        <div class="menu-card bg-brand-card rounded-2xl overflow-hidden border border-white/5 hover:border-brand-orange/50 transition duration-300 group" data-category="extras">
+          <div class="h-52 overflow-hidden relative">
+            <img src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?q=80&w=800&auto=format&fit=crop" alt="Loaded Cajun Cheese Fries" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+            <span class="absolute top-3 left-3 bg-brand-gold text-black text-[11px] font-extrabold uppercase px-2.5 py-1 rounded-md">Must Try Side</span>
+          </div>
+          <div class="p-6">
+            <div class="flex items-start justify-between gap-2">
+              <h3 class="font-heading font-bold text-xl text-white">Loaded Seasoned Cajun Fries</h3>
+              <span class="text-brand-gold font-heading font-black text-xl">$6.49</span>
+            </div>
+            <p class="text-zinc-400 text-sm mt-2">Crisp crinkle-cut fries loaded with warm cheddar cheese sauce, bacon bits, and Cajun spice.</p>
+            <div class="mt-6 flex items-center justify-between pt-4 border-t border-white/5">
+              <span class="text-xs text-zinc-400 font-medium">Add chicken on top for +$3</span>
+              <a href="tel:2252184448" class="text-xs bg-brand-orange hover:bg-orange-600 text-white font-bold px-4 py-2 rounded-lg transition">Order Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 6: Fried Okra & Extras -->
+        <div class="menu-card bg-brand-card rounded-2xl overflow-hidden border border-white/5 hover:border-brand-orange/50 transition duration-300 group" data-category="extras">
+          <div class="h-52 overflow-hidden relative">
+            <img src="https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?q=80&w=800&auto=format&fit=crop" alt="Southern Fried Okra" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          </div>
+          <div class="p-6">
+            <div class="flex items-start justify-between gap-2">
+              <h3 class="font-heading font-bold text-xl text-white">Crispy Southern Fried Okra</h3>
+              <span class="text-brand-gold font-heading font-black text-xl">$4.99</span>
+            </div>
+            <p class="text-zinc-400 text-sm mt-2">Golden cornmeal breaded okra bites, fried crisp and seasoned to perfection.</p>
+            <div class="mt-6 flex items-center justify-between pt-4 border-t border-white/5">
+              <span class="text-xs text-zinc-400 font-medium">Served with house remoulade</span>
+              <a href="tel:2252184448" class="text-xs bg-brand-orange hover:bg-orange-600 text-white font-bold px-4 py-2 rounded-lg transition">Order Now</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Full Menu Callout -->
+      <div class="mt-12 text-center">
+        <p class="text-zinc-400 text-sm">Need catering for a tailgate or party? Call us directly for bulk discounts.</p>
+        <a href="tel:2252184448" class="inline-flex items-center gap-2 text-brand-orange font-bold hover:underline mt-2">
+          Call (225) 218-4448 for Bulk & Catering <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= FLAVOR HEAT METER ================= -->
+  <section id="flavors" class="py-20 bg-[#121419] border-y border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-brand-orange text-sm font-bold uppercase tracking-wider">Sauces & Rubs</span>
+        <h2 class="text-3xl sm:text-5xl font-heading font-extrabold text-white mt-2">Find Your Heat Level</h2>
+        <p class="text-zinc-400 mt-3 text-sm sm:text-base">From sweet & tangy to Louisiana scorchers, pick your favorite sauce toss.</p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <!-- Flavor 1: Mild / Sweet -->
+        <div class="bg-brand-card p-6 rounded-2xl border border-white/5 hover:border-brand-gold/30 transition">
+          <div class="flex items-center justify-between mb-4">
+            <span class="text-xs font-extrabold uppercase px-2.5 py-1 bg-yellow-500/10 text-yellow-400 rounded-md">Sweet & Savory</span>
+            <div class="flex text-yellow-400 text-xs gap-0.5">
+              <i data-lucide="flame" class="w-4 h-4 fill-yellow-400"></i>
+            </div>
+          </div>
+          <h3 class="font-heading font-bold text-lg text-white">Honey BBQ & Garlic Parm</h3>
+          <p class="text-zinc-400 text-xs mt-2 leading-relaxed">Smoky sweet brown sugar barbecue or rich buttery garlic and real shaved parmesan.</p>
+        </div>
+
+        <!-- Flavor 2: Lemon Pepper (The Baton Rouge Staple) -->
+        <div class="bg-brand-card p-6 rounded-2xl border border-white/5 hover:border-brand-gold/30 transition relative overflow-hidden">
+          <span class="absolute top-2 right-2 text-[10px] bg-brand-orange text-white px-2 py-0.5 rounded font-bold uppercase">BR Favorite</span>
+          <div class="flex items-center justify-between mb-4">
+            <span class="text-xs font-extrabold uppercase px-2.5 py-1 bg-brand-orange/10 text-brand-orange rounded-md">Signature Rub</span>
+            <div class="flex text-brand-orange text-xs gap-0.5">
+              <i data-lucide="flame" class="w-4 h-4 fill-brand-orange"></i>
+              <i data-lucide="flame" class="w-4 h-4 fill-brand-orange"></i>
+            </div>
+          </div>
+          <h3 class="font-heading font-bold text-lg text-white">Lemon Pepper Glaze</h3>
+          <p class="text-zinc-400 text-xs mt-2 leading-relaxed">Tangy, zesty citrus cracked black pepper wet sauce or dry rub seasoning.</p>
+        </div>
+
+        <!-- Flavor 3: Medium Buffalo / Cajun -->
+        <div class="bg-brand-card p-6 rounded-2xl border border-white/5 hover:border-brand-orange/30 transition">
+          <div class="flex items-center justify-between mb-4">
+            <span class="text-xs font-extrabold uppercase px-2.5 py-1 bg-orange-600/10 text-orange-500 rounded-md">Medium Heat</span>
+            <div class="flex text-orange-500 text-xs gap-0.5">
+              <i data-lucide="flame" class="w-4 h-4 fill-orange-500"></i>
+              <i data-lucide="flame" class="w-4 h-4 fill-orange-500"></i>
+              <i data-lucide="flame" class="w-4 h-4 fill-orange-500"></i>
+            </div>
+          </div>
+          <h3 class="font-heading font-bold text-lg text-white">Sweet Heat & Cajun Ranch</h3>
+          <p class="text-zinc-400 text-xs mt-2 leading-relaxed">The perfect balance of Louisiana cayenne pepper spice with honey sweetness.</p>
+        </div>
+
+        <!-- Flavor 4: Inferno -->
+        <div class="bg-brand-card p-6 rounded-2xl border border-white/5 hover:border-brand-red/30 transition">
+          <div class="flex items-center justify-between mb-4">
+            <span class="text-xs font-extrabold uppercase px-2.5 py-1 bg-red-600/10 text-red-500 rounded-md">Scorching</span>
+            <div class="flex text-brand-red text-xs gap-0.5">
+              <i data-lucide="flame" class="w-4 h-4 fill-brand-red"></i>
+              <i data-lucide="flame" class="w-4 h-4 fill-brand-red"></i>
+              <i data-lucide="flame" class="w-4 h-4 fill-brand-red"></i>
+              <i data-lucide="flame" class="w-4 h-4 fill-brand-red"></i>
+            </div>
+          </div>
+          <h3 class="font-heading font-bold text-lg text-white">Mango Habanero & Atomic</h3>
+          <p class="text-zinc-400 text-xs mt-2 leading-relaxed">Serious heat loaded with real habanero peppers and signature chili spices.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT SECTION ================= -->
+  <section id="about" class="py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        
+        <div class="relative">
+          <div class="rounded-3xl overflow-hidden border border-white/10 shadow-2xl">
+            <img 
+              src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?q=80&w=1000&auto=format&fit=crop" 
+              alt="Wings N Extras Kitchen" 
+              class="w-full h-full object-cover"
+            />
+          </div>
+          <!-- Experience Badge -->
+          <div class="absolute -bottom-6 -right-6 bg-brand-orange text-white p-6 rounded-2xl shadow-xl hidden sm:block">
+            <div class="font-heading font-black text-3xl">100%</div>
+            <div class="text-xs font-bold uppercase tracking-wider">Fresh & Cooked To Order</div>
+          </div>
+        </div>
+
+        <div class="space-y-6">
+          <span class="text-brand-orange text-sm font-bold uppercase tracking-wider">About Wings N Extras</span>
+          <h2 class="text-3xl sm:text-5xl font-heading font-extrabold text-white leading-tight">
+            Serving Sherwood Forest with Real Baton Rouge Flavor.
+          </h2>
+          <p class="text-zinc-400 text-base leading-relaxed">
+            At Wings N Extras, we believe wings shouldn't sit under a heat lamp. Every order is dropped fresh into the fryer, cooked to golden crispy perfection, and hand-tossed in your favorite sauces.
+          </p>
+          <p class="text-zinc-400 text-base leading-relaxed">
+            Whether you want traditional bone-in, tender boneless strips, or a mountain of loaded fries, we are proud to serve our Baton Rouge community with quality you can taste in every bite.
+          </p>
+          
+          <div class="pt-4 flex flex-col sm:flex-row gap-4">
+            <div class="bg-brand-card p-4 rounded-xl border border-white/5">
+              <h4 class="font-heading font-bold text-white text-lg">No Heat Lamps</h4>
+              <p class="text-xs text-zinc-400 mt-1">Made when you order so it stays crispy all the way home.</p>
+            </div>
+            <div class="bg-brand-card p-4 rounded-xl border border-white/5">
+              <h4 class="font-heading font-bold text-white text-lg">Generous Portions</h4>
+              <p class="text-xs text-zinc-400 mt-1">Big wings, loaded sides, and unbeatable combo value.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= REVIEWS / SOCIAL PROOF ================= -->
+  <section id="reviews" class="py-20 bg-[#121419] border-y border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <div class="flex items-center justify-center gap-1 text-brand-gold mb-2">
+          <i data-lucide="star" class="w-5 h-5 fill-brand-gold"></i>
+          <i data-lucide="star" class="w-5 h-5 fill-brand-gold"></i>
+          <i data-lucide="star" class="w-5 h-5 fill-brand-gold"></i>
+          <i data-lucide="star" class="w-5 h-5 fill-brand-gold"></i>
+          <i data-lucide="star" class="w-5 h-5 fill-brand-gold"></i>
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-heading font-extrabold text-white">What Our Customers Say</h2>
+        <p class="text-zinc-400 mt-2 text-sm">Real reviews from our Sherwood Forest regulars.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        
+        <div class="bg-brand-card p-6 rounded-2xl border border-white/5 flex flex-col justify-between">
+          <p class="text-zinc-300 text-sm italic leading-relaxed">
+            "The lemon pepper wet wings here are unbeatable in Baton Rouge. Always hot, super crispy skin, and the fries are seasoned perfectly."
+          </p>
+          <div class="mt-6 pt-4 border-t border-white/5 flex items-center justify-between">
+            <span class="font-heading font-bold text-white text-sm">Marcus D.</span>
+            <span class="text-xs text-zinc-400">Google Review</span>
+          </div>
+        </div>
+
+        <div class="bg-brand-card p-6 rounded-2xl border border-white/5 flex flex-col justify-between">
+          <p class="text-zinc-300 text-sm italic leading-relaxed">
+            "Great hidden gem on Sherwood! The wings are actually big (not tiny like franchise spots) and they do not skimp on the sauce."
+          </p>
+          <div class="mt-6 pt-4 border-t border-white/5 flex items-center justify-between">
+            <span class="font-heading font-bold text-white text-sm">Keisha T.</span>
+            <span class="text-xs text-zinc-400">Sherwood Forest Local</span>
+          </div>
+        </div>
+
+        <div class="bg-brand-card p-6 rounded-2xl border border-white/5 flex flex-col justify-between">
+          <p class="text-zinc-300 text-sm italic leading-relaxed">
+            "Ordered a 20 piece combo for the LSU game. Ready right on time, hot and crispy. The sweet heat sauce is top tier!"
+          </p>
+          <div class="mt-6 pt-4 border-t border-white/5 flex items-center justify-between">
+            <span class="font-heading font-bold text-white text-sm">Brandon W.</span>
+            <span class="text-xs text-zinc-400">Google Review</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= LOCATION, HOURS & CONTACT ================= -->
+  <section id="location" class="py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="bg-brand-card rounded-3xl border border-white/10 overflow-hidden shadow-2xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12">
+          
+          <!-- Contact Details -->
+          <div class="lg:col-span-6 p-8 sm:p-12 space-y-8">
+            <div>
+              <span class="text-brand-orange text-sm font-bold uppercase tracking-wider">Visit Us</span>
+              <h2 class="text-3xl font-heading font-extrabold text-white mt-1">Hours & Location</h2>
+              <p class="text-zinc-400 text-sm mt-2">Conveniently located on North Sherwood Forest Drive.</p>
+            </div>
+
+            <div class="space-y-4 text-sm">
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-xl bg-brand-orange/10 flex items-center justify-center text-brand-orange shrink-0">
+                  <i data-lucide="map-pin" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-white">Address</div>
+                  <p class="text-zinc-400">1295 N Sherwood Forest Dr, Ste A<br/>Baton Rouge, LA 70815</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-xl bg-brand-orange/10 flex items-center justify-center text-brand-orange shrink-0">
+                  <i data-lucide="phone" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-white">Call to Order</div>
+                  <a href="tel:2252184448" class="text-brand-orange font-bold hover:underline">(225) 218-4448</a>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-xl bg-brand-orange/10 flex items-center justify-center text-brand-orange shrink-0">
+                  <i data-lucide="clock" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-white">Operating Hours</div>
+                  <ul class="text-zinc-400 text-xs space-y-1 mt-1">
+                    <li class="flex justify-between gap-6"><span>Mon – Thu:</span> <span class="text-zinc-200">11:00 AM – 9:00 PM</span></li>
+                    <li class="flex justify-between gap-6"><span>Fri – Sat:</span> <span class="text-zinc-200">11:00 AM – 10:00 PM</span></li>
+                    <li class="flex justify-between gap-6"><span>Sunday:</span> <span class="text-zinc-200">12:00 PM – 8:00 PM</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-2 flex gap-3">
+              <a href="https://maps.google.com/?q=1295+N+Sherwood+Forest+Dr+Ste+A+Baton+Rouge+LA+70815" target="_blank" rel="noopener noreferrer" class="bg-zinc-800 hover:bg-zinc-700 text-white text-xs font-bold px-5 py-3 rounded-xl transition flex items-center gap-2">
+                <i data-lucide="navigation" class="w-4 h-4 text-brand-orange"></i> Get Directions
+              </a>
+              <a href="tel:2252184448" class="bg-brand-orange hover:bg-orange-600 text-white text-xs font-bold px-5 py-3 rounded-xl transition flex items-center gap-2">
+                <i data-lucide="phone" class="w-4 h-4"></i> Call Store
+              </a>
+            </div>
+          </div>
+
+          <!-- Embedded Map -->
+          <div class="lg:col-span-6 min-h-[300px] bg-zinc-900 border-t lg:border-t-0 lg:border-l border-white/10">
+            <iframe 
+              title="Wings N Extras Map" 
+              src="https://maps.google.com/maps?q=1295%20N%20Sherwood%20Forest%20Dr%20Ste%20A%2C%20Baton%20Rouge%2C%20LA%2070815&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+              class="w-full h-full min-h-[350px] border-0" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="bg-black py-12 border-t border-white/10 text-xs text-zinc-400">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+        
+        <div>
+          <span class="font-heading font-black text-xl text-white">WINGS <span class="text-brand-orange">N</span> EXTRAS</span>
+          <p class="mt-1">1295 N Sherwood Forest Dr, Ste A, Baton Rouge, LA 70815</p>
+        </div>
+
+        <div class="flex flex-wrap justify-center gap-6 text-zinc-400">
+          <a href="#menu" class="hover:text-white transition">Menu</a>
+          <a href="#flavors" class="hover:text-white transition">Sauces</a>
+          <a href="#about" class="hover:text-white transition">About</a>
+          <a href="#location" class="hover:text-white transition">Location</a>
+          <a href="tel:2252184448" class="hover:text-white transition">(225) 218-4448</a>
+        </div>
+
+        <div class="text-zinc-400">
+          &copy; <span id="current-year"></span> Wings N Extras LLC. All rights reserved.
+        </div>
+
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= STICKY MOBILE BOTTOM ORDER BAR ================= -->
+  <div class="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-[#0F1115]/95 backdrop-blur-md border-t border-white/15 p-3 flex items-center gap-3">
+    <a href="tel:2252184448" class="flex-1 bg-zinc-800 hover:bg-zinc-700 text-white font-bold py-3 px-4 rounded-xl text-xs flex items-center justify-center gap-1.5 transition">
+      <i data-lucide="phone" class="w-4 h-4 text-brand-orange"></i>
+      Call Store
+    </a>
+    <a href="#menu" class="flex-1 bg-brand-orange hover:bg-orange-600 text-white font-bold py-3 px-4 rounded-xl text-xs flex items-center justify-center gap-1.5 shadow-lg shadow-brand-orange/30 transition">
+      <i data-lucide="shopping-bag" class="w-4 h-4"></i>
+      Order Online
+    </a>
+  </div>
+
+  <!-- ================= SCRIPTS ================= -->
+  <script>
+    // Initialize Lucide Icons
+    lucide.createIcons();
+
+    // Set Dynamic Year in Footer
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+
+    // Mobile Menu Toggle
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+    mobileBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+
+    // Menu Category Filtering Logic
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    const menuCards = document.querySelectorAll('.menu-card');
+
+    tabBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        // Reset button states
+        tabBtns.forEach(b => {
+          b.classList.remove('bg-brand-orange', 'text-white');
+          b.classList.add('bg-zinc-800', 'text-zinc-300');
+        });
+
+        // Activate clicked button
+        btn.classList.add('bg-brand-orange', 'text-white');
+        btn.classList.remove('bg-zinc-800', 'text-zinc-300');
+
+        const category = btn.getAttribute('data-category');
+
+        menuCards.forEach(card => {
+          if (category === 'all' || card.getAttribute('data-category') === category) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
